@@ -1,17 +1,17 @@
 - [[Home]]
 - [[Quick Start]]
-- [[helper.md]]
+- [helper](https://github.com/Clouder0/AnkiIn/wiki/helper)
   - [[ankiConnectHelper]]
   - [[genankiHelper]]
   - [[formatHelper]]
-- [[notetypes.md]]
+- [notetypes](https://github.com/Clouder0/AnkiIn/wiki/notetypes)
   - [[QA]]
   - [[Cloze]]
   - [[Choices]]
   - [[ListCloze]]
   - [[TableCloze]]
   - [[External Note Types]]
-- [[parser.md]]
+- [parser](https://github.com/Clouder0/AnkiIn/wiki/parser)
   - [[markdown]]
 - [[config]]
 - [[notetype_loader]]
