@@ -1,17 +1,17 @@
 - [[Home]]
 - [[Quick Start]]
-- helper
+- [[helper]]
   - [[ankiConnectHelper]]
   - [[genankiHelper]]
   - [[formatHelper]]
-- notetypes
+- [[notetypes]]
   - [[QA]]
   - [[Cloze]]
   - [[Choices]]
   - [[ListCloze]]
   - [[TableCloze]]
   - [[External Note Types]]
-- parser
+- [[parser]]
   - [[markdown]]
 - [[config]]
 - [[notetype_loader]]
