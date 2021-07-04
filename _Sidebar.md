@@ -6,6 +6,7 @@
   - [[formatHelper]]
 - [notetypes](https://github.com/Clouder0/AnkiIn/wiki/notetypes)
   - [[QA]]
+  - [[MQA]]
   - [[Cloze]]
   - [[Choices]]
   - [[ListCloze]]
